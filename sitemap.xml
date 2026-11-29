@@ -70,5 +70,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.geologofedele.it/en/contact"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geologofedele.it/contatti"/>
   </url>
+  <url><loc>https://www.geologofedele.it/misure-vibrazioni-edifici</loc><changefreq>yearly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.geologofedele.it/misure-vibrazioni-edifici"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.geologofedele.it/en/ambient-vibration-buildings"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geologofedele.it/misure-vibrazioni-edifici"/>
+  </url>
+  <url><loc>https://www.geologofedele.it/en/ambient-vibration-buildings</loc><changefreq>yearly</changefreq><priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.geologofedele.it/misure-vibrazioni-edifici"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.geologofedele.it/en/ambient-vibration-buildings"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.geologofedele.it/misure-vibrazioni-edifici"/>
+  </url>
   <url><loc>https://www.geologofedele.it/privacy</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>
