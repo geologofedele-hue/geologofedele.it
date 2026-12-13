@@ -10,10 +10,10 @@
   --ink-soft: #45555f;
   --ink-faint: #6c7a82;
   --paper: #ffffff;
-  --paper-warm: #f6f4ee;
-  --paper-warm-2: #eee9df;
-  --line: #e4dfd3;
-  --line-strong: #d0c8b6;
+  --paper-warm: #edf1f5;
+  --paper-warm-2: #e1e8ee;
+  --line: #d9e0e7;
+  --line-strong: #bfcad4;
 
   /* accenti dal logo: verde, sabbia, azzurro-ardesia */
   --green: #7ab63f;
@@ -387,7 +387,7 @@ img.is-placeholder { object-fit: contain !important; padding: 12%; background: v
 
 /* ---------------------------------------------------------------- CTA band (chiara) */
 .cta-band {
-  background: var(--accent-tint);
+  background: #e2e9f0;
   border-top: 3px solid var(--accent);
   text-align: center;
 }
